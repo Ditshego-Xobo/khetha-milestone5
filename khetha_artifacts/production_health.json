@@ -1,0 +1,28 @@
+{
+    "generated_at": "2026-12-06T13:21:52.886892+00:00",
+    "active_version": "1.0.0",
+    "successful_predictions": 7,
+    "rejected_requests": 3,
+    "average_latency_ms": 17.63141429650464,
+    "p95_latency_ms": 21.69019000139087,
+    "baseline_f1": 0.18181818181818182,
+    "current_f1": 0.17391304347826086,
+    "f1_drop": 0.007905138339920958,
+    "accuracy_decay": null,
+    "active_drift_flags": [],
+    "retraining_required": false,
+    "version_history": [
+        {
+            "version": "1.0.0",
+            "timestamp": "2026-12-06T13:21:51.224679+00:00",
+            "event": "serialized",
+            "artifact": "khetha_artifacts\\pipeline_v1.0.0.joblib",
+            "sha256": "1facee847a62d00f3de3159f832721a7283da8df80cc449fb63d3f65ac73b911"
+        },
+        {
+            "version": "1.0.0",
+            "timestamp": "2026-12-06T13:21:52.475920+00:00",
+            "event": "activated_in_staging"
+        }
+    ]
+}

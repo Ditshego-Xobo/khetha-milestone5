@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khetha Mutual Production Health</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #203040;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+header {
+    background: #17354d;
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+section {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+.metric {
+    background: #edf3f7;
+    padding: 18px;
+    border-radius: 8px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #dddddd;
+}
+th {
+    background: #17354d;
+    color: white;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Khetha Mutual</h1>
+<h2>Production Health Dashboard</h2>
+<p>Local staging monitoring</p>
+<p>Active version: 1.0.0</p>
+<p>NO ACTIVE RETRAINING TRIGGER</p>
+</header>
+
+<section>
+<h2>Inference and Performance</h2>
+<div class="grid">
+
+<div class="metric">
+Successful predictions
+<h2>7</h2>
+</div>
+
+<div class="metric">
+Rejected requests
+<h2>3</h2>
+</div>
+
+<div class="metric">
+Average latency (ms)
+<h2>17.6314</h2>
+</div>
+
+<div class="metric">
+P95 latency (ms)
+<h2>21.6902</h2>
+</div>
+
+<div class="metric">
+Current F1
+<h2>0.1739</h2>
+</div>
+
+<div class="metric">
+Absolute F1 drop
+<h2>0.0079</h2>
+</div>
+
+<div class="metric">
+Balanced accuracy decay
+<h2>Not measured</h2>
+</div>
+
+<div class="metric">
+Active drift flags
+<h2>0</h2>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Feature Drift Monitoring</h2>
+<table>
+<tr>
+<th>Feature</th>
+<th>PSI</th>
+<th>Status</th>
+</tr>
+<tr><td>province</td><td>0.0085</td><td>OK</td></tr><tr><td>claim_type</td><td>0.0055</td><td>OK</td></tr><tr><td>submission_channel</td><td>0.0050</td><td>OK</td></tr><tr><td>vehicle_age_years</td><td>0.0027</td><td>OK</td></tr><tr><td>policyholder_tenure_months</td><td>0.0091</td><td>OK</td></tr><tr><td>prior_claims_count</td><td>0.0013</td><td>OK</td></tr><tr><td>tracking_device_installed</td><td>0.0001</td><td>OK</td></tr>
+</table>
+</section>
+
+<section>
+<h2>Model Version History</h2>
+<table>
+<tr>
+<th>Version</th>
+<th>Timestamp</th>
+<th>Event</th>
+</tr>
+<tr><td>1.0.0</td><td>2026-12-06T13:21:51.224679+00:00</td><td>serialized</td></tr><tr><td>1.0.0</td><td>2026-12-06T13:21:52.475920+00:00</td><td>activated_in_staging</td></tr>
+</table>
+</section>
+
+<section>
+<h2>Monitoring Schedule</h2>
+<p>PSI: Daily</p>
+<p>Performance: Weekly when labels are available</p>
+<p>Latency: Every inference request</p>
+<p>Audit review: Monthly</p>
+<p>Generated: 2026-12-06T13:21:52.890026+00:00</p>
+<p>This dashboard reports local staging measurements,
+not live production traffic.</p>
+</section>
+
+</body>
+</html>

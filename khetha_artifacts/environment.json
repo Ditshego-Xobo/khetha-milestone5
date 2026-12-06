@@ -1,0 +1,18 @@
+{
+    "python": "3.14.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "dependencies": {
+        "pandas": "2.3.3",
+        "numpy": "2.3.5",
+        "scikit-learn": "1.8.0",
+        "matplotlib": "3.10.8",
+        "scipy": "1.16.3",
+        "optuna": "5.1.0",
+        "shap": "0.52.0",
+        "joblib": "1.5.3"
+    },
+    "lock_file": "khetha_artifacts\\requirements_lock.txt",
+    "lock_sha256": "7f6598885e429a1daa5b33962c110844121ea5ed311f296a4413735d8981f179",
+    "generated_at": "2026-12-06T13:21:52.465528+00:00"
+}

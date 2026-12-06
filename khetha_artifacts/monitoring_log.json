@@ -1,0 +1,58 @@
+[
+    {
+        "timestamp": "2026-12-06T13:21:52.875349+00:00",
+        "version": "1.0.0",
+        "reference_records": 8723,
+        "current_records": 1277,
+        "feature_results": {
+            "province": {
+                "psi": 0.00849912825803046,
+                "drift_level": "stable",
+                "threshold_exceeded": false
+            },
+            "claim_type": {
+                "psi": 0.005494739295870667,
+                "drift_level": "stable",
+                "threshold_exceeded": false
+            },
+            "submission_channel": {
+                "psi": 0.005031506615624366,
+                "drift_level": "stable",
+                "threshold_exceeded": false
+            },
+            "vehicle_age_years": {
+                "psi": 0.0026723122832240064,
+                "drift_level": "stable",
+                "threshold_exceeded": false
+            },
+            "policyholder_tenure_months": {
+                "psi": 0.009140032272114528,
+                "drift_level": "stable",
+                "threshold_exceeded": false
+            },
+            "prior_claims_count": {
+                "psi": 0.0013114748379793512,
+                "drift_level": "stable",
+                "threshold_exceeded": false
+            },
+            "tracking_device_installed": {
+                "psi": 0.00012730933442914888,
+                "drift_level": "stable",
+                "threshold_exceeded": false
+            }
+        },
+        "active_drift_flags": [],
+        "baseline_f1": 0.18181818181818182,
+        "current_f1": 0.17391304347826086,
+        "f1_drop": 0.007905138339920958,
+        "baseline_balanced_accuracy": 0.6621050910341639,
+        "current_balanced_accuracy": null,
+        "accuracy_decay": null,
+        "performance_trigger": false,
+        "retraining_required": false,
+        "thresholds": {
+            "psi": 0.15,
+            "f1_drop": 0.05
+        }
+    }
+]

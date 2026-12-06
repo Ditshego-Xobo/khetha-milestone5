@@ -1,0 +1,123 @@
+{
+    "model_name": "Khetha Mutual Fraud Detection",
+    "training_date": "2026-12-06T13:21:51.112167+00:00",
+    "training_records": 8000,
+    "testing_records": 2000,
+    "features_expected": [
+        "province",
+        "claim_type",
+        "submission_channel",
+        "vehicle_age_years",
+        "policyholder_tenure_months",
+        "prior_claims_count",
+        "tracking_device_installed"
+    ],
+    "feature_schema": {
+        "province": {
+            "type": "categorical"
+        },
+        "claim_type": {
+            "type": "categorical"
+        },
+        "submission_channel": {
+            "type": "categorical"
+        },
+        "vehicle_age_years": {
+            "type": "numeric",
+            "minimum": 0
+        },
+        "policyholder_tenure_months": {
+            "type": "numeric",
+            "minimum": 0
+        },
+        "prior_claims_count": {
+            "type": "numeric",
+            "minimum": 0
+        },
+        "tracking_device_installed": {
+            "type": "boolean"
+        }
+    },
+    "metrics": {
+        "balanced_accuracy": 0.6621050910341639,
+        "precision": 0.10940919037199125,
+        "recall": 0.5376344086021505,
+        "f1": 0.18181818181818182,
+        "roc_auc": 0.6897451945576851,
+        "pr_auc": 0.1549067977913558
+    },
+    "performance_ci": [
+        0.5926006184679093,
+        0.6938221083217897
+    ],
+    "performance_ci_source": "Milestone 3 nested Random Forest grid search",
+    "nested_cv_mean": 0.6432,
+    "shap_summary": {
+        "categorical__claim_type_hijacking": 0.0640503050805152,
+        "categorical__claim_type_collision": 0.0248417505214885,
+        "categorical__claim_type_windscreen": 0.020192136006019,
+        "categorical__claim_type_theft": 0.0156987225571569,
+        "categorical__province_Gauteng": 0.0087628044286331,
+        "categorical__province_Western Cape": 0.0064132184522394,
+        "numeric__policyholder_tenure_months": 0.0063177074537384,
+        "categorical__claim_type_vandalism": 0.0057795774537981,
+        "categorical__province_KwaZulu-Natal": 0.0056472845061178,
+        "numeric__vehicle_age_years": 0.0047143316625578,
+        "categorical__submission_channel_USSD": 0.0039093011067191,
+        "categorical__claim_type_fire": 0.003455168507721,
+        "categorical__tracking_device_installed_True": 0.0033293798813294,
+        "categorical__province_Eastern Cape": 0.003310066886795,
+        "categorical__submission_channel_branch": 0.0032278740526713,
+        "categorical__province_North West": 0.001828648411408,
+        "categorical__tracking_device_installed_False": 0.0018254910924721,
+        "categorical__submission_channel_mobile_app": 0.0018173482381493,
+        "numeric__prior_claims_count": 0.001484721010175,
+        "categorical__province_Mpumalanga": 0.0014558328411419,
+        "categorical__province_Limpopo": 0.0014138134058617,
+        "categorical__submission_channel_call_centre": 0.0008325783417859,
+        "categorical__claim_type_weather": 0.0007379750106326,
+        "categorical__submission_channel_web_portal": 0.0004318872738922,
+        "categorical__province_Free State": 0.0004175626181081,
+        "categorical__province_Northern Cape": 6.857937735088868e-05
+    },
+    "model_parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0002915443189153752,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 4,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 41,
+        "n_jobs": 1,
+        "oob_score": true,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "random_state": 42,
+    "data_sha256": "959cbd7186cdfb601f64b26f7e7532074c29beb93dd304abf8c3530da532d9d4",
+    "version": "1.0.0",
+    "deployment_date": "2026-12-06T13:21:51.173667+00:00",
+    "expected_columns": [
+        "province",
+        "claim_type",
+        "submission_channel",
+        "vehicle_age_years",
+        "policyholder_tenure_months",
+        "prior_claims_count",
+        "tracking_device_installed"
+    ],
+    "artifact": "khetha_artifacts\\pipeline_v1.0.0.joblib",
+    "drift_thresholds": {
+        "psi": 0.15,
+        "f1_drop": 0.05
+    },
+    "sha256": "1facee847a62d00f3de3159f832721a7283da8df80cc449fb63d3f65ac73b911"
+}

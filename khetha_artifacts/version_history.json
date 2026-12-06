@@ -1,0 +1,14 @@
+[
+    {
+        "version": "1.0.0",
+        "timestamp": "2026-12-06T13:21:51.224679+00:00",
+        "event": "serialized",
+        "artifact": "khetha_artifacts\\pipeline_v1.0.0.joblib",
+        "sha256": "1facee847a62d00f3de3159f832721a7283da8df80cc449fb63d3f65ac73b911"
+    },
+    {
+        "version": "1.0.0",
+        "timestamp": "2026-12-06T13:21:52.475920+00:00",
+        "event": "activated_in_staging"
+    }
+]

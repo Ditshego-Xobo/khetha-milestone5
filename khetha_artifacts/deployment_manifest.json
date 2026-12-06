@@ -1,0 +1,78 @@
+{
+    "model_name": "Khetha Mutual Fraud Detection",
+    "version": "1.0.0",
+    "artifact": "khetha_artifacts\\pipeline_v1.0.0.joblib",
+    "artifact_sha256": "1facee847a62d00f3de3159f832721a7283da8df80cc449fb63d3f65ac73b911",
+    "metadata": "metadata_v1.0.0.json",
+    "deployment_date": "2026-12-06T13:21:52.467968+00:00",
+    "runtime": {
+        "python": "3.14.10",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "architecture": "AMD64",
+        "dependencies": {
+            "pandas": "2.3.3",
+            "numpy": "2.3.5",
+            "scikit-learn": "1.8.0",
+            "matplotlib": "3.10.8",
+            "scipy": "1.16.3",
+            "optuna": "5.1.0",
+            "shap": "0.52.0",
+            "joblib": "1.5.3"
+        },
+        "lock_file": "khetha_artifacts\\requirements_lock.txt",
+        "lock_sha256": "7f6598885e429a1daa5b33962c110844121ea5ed311f296a4413735d8981f179",
+        "generated_at": "2026-12-06T13:21:52.465528+00:00"
+    },
+    "expected_features": [
+        "province",
+        "claim_type",
+        "submission_channel",
+        "vehicle_age_years",
+        "policyholder_tenure_months",
+        "prior_claims_count",
+        "tracking_device_installed"
+    ],
+    "feature_schema": {
+        "province": {
+            "type": "categorical"
+        },
+        "claim_type": {
+            "type": "categorical"
+        },
+        "submission_channel": {
+            "type": "categorical"
+        },
+        "vehicle_age_years": {
+            "type": "numeric",
+            "minimum": 0
+        },
+        "policyholder_tenure_months": {
+            "type": "numeric",
+            "minimum": 0
+        },
+        "prior_claims_count": {
+            "type": "numeric",
+            "minimum": 0
+        },
+        "tracking_device_installed": {
+            "type": "boolean"
+        }
+    },
+    "monitoring_schedule": {
+        "psi": "Daily",
+        "performance": "Weekly when labels are available",
+        "latency": "Every inference request",
+        "audit_review": "Monthly"
+    },
+    "drift_thresholds": {
+        "psi": 0.15,
+        "f1_drop": 0.05
+    },
+    "prediction_schema": {
+        "flag": "integer: 0 or 1",
+        "prob": "number: 0 to 1",
+        "version": "string"
+    },
+    "deployment_mode": "local_staging",
+    "approval_status": "pending_production_review"
+}
